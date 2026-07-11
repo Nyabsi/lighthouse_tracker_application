@@ -3,7 +3,7 @@ import sys
 import time
 import signal
 
-import hid  # pip install hid
+import hid
 
 VENDOR_ID = 0x28DE
 PRODUCT_ID = 0x2300
