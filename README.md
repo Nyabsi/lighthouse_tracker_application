@@ -94,5 +94,5 @@ lighthouse_watchman_update.exe -bw3
 2. flash the new firmware to the application "partition" aka the Atmel ATSAMG55
 
 ```
-lighthouse_watchman_update.exe -mw3 --via-bootloader --force-update --target=application tundra_charging_fix.fw
+lighthouse_watchman_update.exe -mw3 --via-bootloader --force-update --target=application <path to file>
 ```
